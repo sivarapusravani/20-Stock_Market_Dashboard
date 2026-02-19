@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #b6d0f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container {
+    background: rgb(194, 250, 250);
+    width: 90%;
+    max-width: 600px;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+h1 {
+    margin-bottom: 20px;
+}
+.search-box {
+    margin-bottom: 20px;
+}
+.search-box input {
+    padding: 10px;
+    width: 65%;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+.search-box button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #4e73df;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.search-box button:hover {
+    background: #2e59d9;
+}
+.card {
+    background: #f8f9fc;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.price-box {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+#change {
+    font-weight: bold;
+}

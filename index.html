@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Stock Market Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="container">
+    <h1>📈 Live Stock Dashboard</h1>
+    <div class="search-box">
+        <input type="text" id="symbol" placeholder="Enter Stock Symbol (AAPL)">
+        <button onclick="startTracking()">Track</button>
+    </div>
+    <div class="card">
+        <h2 id="stockName">--</h2>
+        <div class="price-box">
+            $ <span id="price">--</span>
+        </div>
+        <p id="change"></p>
+    </div>
+    <canvas id="chart"></canvas>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
